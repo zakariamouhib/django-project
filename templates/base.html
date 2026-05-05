@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Zaak Tennis Academy{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="/">
+      Zaak Tennis Academy
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="/">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="/club/">Club de Sport</a></li>
+        <li class="nav-item"><a class="nav-link" href="/offres/">Offres & Promos</a></li>
+        <li class="nav-item"><a class="nav-link" href="/evenements/">Événements</a></li>
+        <li class="nav-item"><a class="nav-link" href="/apropos/">À Propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="/contact/">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="/courts/">Courts</a></li>
+        
+        <!-- Mes Reservations (ghir ila mdkhel) -->
+        {% if user.is_authenticated %}
+        <li class="nav-item"><a class="nav-link" href="/mes-reservations/">Mes Réservations</a></li>
+        {% endif %}
+      </ul>
+
+      <!-- Auth Part -->
+      <div class="d-flex align-items-center">
+        {% if user.is_authenticated %}
+            <a href="{% url 'profile' %}" class="nav-link text-light me-3 align-self-center text-decoration-none fw-bold">
+                  {{ user.username }}
+            </a>
+            <button class="btn btn-outline-light me-2" onclick="logout()">
+              Déconnexion
+            </button>
+        {% else %}
+           <a href="{% url 'login' %}" class="btn btn-outline-light me-2">Se connecter</a>
+           <a href="{% url 'register' %}" class="btn btn-success">Créer un compte</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Contenu des pages -->
+<div class="pt-4">
+  {% block content %}{% endblock %}
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

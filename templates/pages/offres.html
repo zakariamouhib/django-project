@@ -1,0 +1,164 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Offres & Promos - Zaak Tennis Academy{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<div class="position-relative text-center text-white py-5" style="background: linear-gradient(135deg, #0a3d2e 0%, #1a6350 45%, #26a17a 100%); padding-top: 160px; padding-bottom: 120px;">
+  <div class="container">
+    <h1 class="display-4 fw-bold mb-3">Offres & Promos</h1>
+    <p class="lead fs-4">Des tarifs avantageux et des packs exclusifs pour progresser toute l’année</p>
+  </div>
+</div>
+
+<div class="container py-5">
+
+  <!-- Search Bar -->
+  <div class="row justify-content-center mb-5">
+    <div class="col-lg-8">
+      <div class="card shadow-sm border-0 p-2">
+        <div class="input-group">
+          <select class="form-select form-select-lg" style="max-width: 220px;">
+            <option>Toutes les villes</option>
+            <option>Casablanca</option>
+            <option>Marrakech</option>
+          </select>
+          <input type="text" class="form-control form-control-lg" placeholder="Rechercher une offre ou un pack...">
+          <button class="btn btn-success btn-lg px-5">Chercher</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="fw-bold mb-5 text-center">Nos Offres Spéciales</h2>
+
+  <div class="row g-4">
+
+    <!-- 1 Pack Annuel Premium -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <span class="badge bg-success position-absolute top-3 start-3">POPULAIRE</span>
+        <img src="{% static 'images/offres/pack-annuel-premium.jpg' %}" class="card-img-top" style="height: 280px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold">Pack Annuel Premium</h5>
+          <h3 class="text-success">2 900 DH</h3>
+          <p class="text-muted text-decoration-line-through">3 600 DH</p>
+          <ul class="list-unstyled small">
+            <li>✓ Accès illimité aux 6 courts</li>
+            <li>✓ 24 cours collectifs</li>
+            <li>✓ Priorité aux réservations</li>
+            <li>✓ Accès Clubhouse</li>
+          </ul>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Souscrire maintenant</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 Stage Intensif -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/offres/stage-intensif.jpg' %}" class="card-img-top" style="height: 280px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold">Stage Intensif Vacances</h5>
+          <h3 class="text-success">1 200 DH</h3>
+          <p class="text-muted">par semaine</p>
+          <ul class="list-unstyled small">
+            <li>✓ 5 séances de 2h/semaine</li>
+            <li>✓ Entraînement + match</li>
+            <li>✓ Juillet & Août 2026</li>
+          </ul>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Réserver le stage</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Pack Débutant -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/offres/pack-debutant.jpg' %}" class="card-img-top" style="height: 280px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold">Pack Débutant 3 Mois</h5>
+          <h3 class="text-success">1 500 DH</h3>
+          <p class="text-muted text-decoration-line-through">1 800 DH</p>
+          <ul class="list-unstyled small">
+            <li>✓ 12 cours collectifs</li>
+            <li>✓ Accès courts 2x/semaine</li>
+            <li>✓ Matériel fourni</li>
+          </ul>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Commencer maintenant</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 Pack Famille -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/offres/pack-famille.jpg' %}" class="card-img-top" style="height: 280px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold">Pack Famille</h5>
+          <h3 class="text-success">4 900 DH</h3>
+          <p class="text-muted text-decoration-line-through">6 000 DH</p>
+          <ul class="list-unstyled small">
+            <li>✓ 2 adultes + 2 enfants</li>
+            <li>✓ Accès illimité</li>
+            <li>✓ Cours collectifs famille</li>
+          </ul>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Souscrire famille</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 Offre Étudiant -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/offres/offre-etudiant.jpg' %}" class="card-img-top" style="height: 280px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold">Offre Étudiant</h5>
+          <h3 class="text-success">990 DH</h3>
+          <p class="text-muted">par mois</p>
+          <ul class="list-unstyled small">
+            <li>✓ Accès courts 3x/semaine</li>
+            <li>✓ Cours collectifs</li>
+            <li>✓ Carte étudiant requise</li>
+          </ul>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Profiter de l'offre</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 Pack Compétition -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/offres/pack-competition.jpg' %}" class="card-img-top" style="height: 280px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold">Pack Compétition</h5>
+          <h3 class="text-success">3 900 DH</h3>
+          <p class="text-muted">par saison</p>
+          <ul class="list-unstyled small">
+            <li>✓ Entraînement intensif</li>
+            <li>✓ Participation tournois</li>
+            <li>✓ Suivi vidéo + coaching</li>
+          </ul>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">S'inscrire</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+{% endblock %}

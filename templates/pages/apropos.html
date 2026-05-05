@@ -1,0 +1,84 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}À Propos - Zaak Tennis Academy{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<div class="position-relative text-center text-white py-5" style="background: linear-gradient(135deg, #0a3d2e 0%, #1a6350 45%, #26a17a 100%); padding-top: 160px; padding-bottom: 140px;">
+  <div class="container">
+    <h1 class="display-4 fw-bold mb-3">À Propos de Zaak Tennis Academy</h1>
+    <p class="lead fs-4">Club de tennis moderne & académie de formation à Casablanca</p>
+    <p class="lead fs-5">Formez-vous, jouez, progressez.</p>
+  </div>
+</div>
+
+<div class="container py-5">
+
+  <!-- Notre Histoire -->
+  <div class="row align-items-center mb-5">
+    <div class="col-lg-6">
+      <h2 class="fw-bold mb-4 text-center text-lg-start">Notre Histoire</h2>
+      <p class="lead">Fondée en 2024 par des passionnés de tennis à Casablanca, Zaak Tennis Academy est née d’une vision claire : offrir aux Marocains une académie de tennis de haut niveau, moderne et accessible à tous les âges et tous les niveaux.</p>
+      <p>En quelques mois seulement, nous sommes devenus l’une des références du tennis au Maroc grâce à nos 6 courts haut de gamme, notre équipe de coaches certifiés et notre approche pédagogique innovante.</p>
+    </div>
+    <div class="col-lg-6 text-center">
+      <img src="{% static 'images/apropos/histoire.jpg' %}" class="img-fluid rounded-4 shadow" alt="Notre Histoire" style="max-height: 380px; object-fit: cover; width: 100%;">
+    </div>
+  </div>
+
+  <!-- Notre Mission -->
+  <h2 class="fw-bold text-center mb-5">Notre Mission</h2>
+  <div class="row g-4 mb-5">
+    <div class="col-md-4">
+      <div class="card h-100 shadow border-0 text-center p-4">
+        <h3 class="text-success mb-3">Former</h3>
+        <p class="small">Développer le talent de chaque joueur, du débutant au compétiteur.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow border-0 text-center p-4">
+        <h3 class="text-success mb-3">Partager</h3>
+        <p class="small">Créer une communauté passionnée et bienveillante autour du tennis.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow border-0 text-center p-4">
+        <h3 class="text-success mb-3">Inspirer</h3>
+        <p class="small">Promouvoir les valeurs du sport : discipline, respect et dépassement de soi.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pourquoi Zaak -->
+  <h2 class="fw-bold text-center mb-5">Pourquoi choisir Zaak Tennis Academy ?</h2>
+  <div class="row g-4">
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 p-4 text-center">
+        <h5>6 Courts Haut de Gamme</h5>
+        <p class="small text-muted">Surface professionnelle, éclairage nocturne et club-house moderne.</p>
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 p-4 text-center">
+        <h5>Coaches Certifiés</h5>
+        <p class="small text-muted">Équipe expérimentée et pédagogique adaptée à tous les âges.</p>
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 p-4 text-center">
+        <h5>Communauté Dynamique</h5>
+        <p class="small text-muted">Tournois, stages, événements et ambiance familiale.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Button (changed to /login) -->
+  <div class="text-center mt-5">
+    <a href="/login" class="btn btn-success btn-lg px-5 py-3">Rejoignez l’aventure Zaak</a>
+  </div>
+
+</div>
+
+{% endblock %}

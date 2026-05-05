@@ -1,0 +1,84 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Mes Réservations - Zaak Tennis Academy{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="fw-bold">Mes Réservations</h1>
+    <a href="/courts/" class="btn btn-success">Réserver un nouveau court</a>
+  </div>
+
+  <!-- Recherche avancée -->
+  <div class="card p-3 shadow-sm mb-4">
+    <form method="get" class="row g-3">
+      <div class="col-md-5">
+        <label class="form-label fw-bold">Rechercher</label>
+        <input type="text" name="search" class="form-control" 
+               placeholder="Nom ou numéro de court..." value="{{ search_query }}">
+      </div>
+      <div class="col-md-3">
+        <label class="form-label fw-bold">Date du</label>
+        <input type="date" name="date_from" class="form-control" value="{{ date_from }}">
+      </div>
+      <div class="col-md-3">
+        <label class="form-label fw-bold">Date au</label>
+        <input type="date" name="date_to" class="form-control" value="{{ date_to }}">
+      </div>
+      <div class="col-md-1 d-flex align-items-end">
+        <button type="submit" class="btn btn-success w-100">Filtrer</button>
+      </div>
+    </form>
+  </div>
+
+  {% if reservations %}
+    <div class="row g-4">
+      {% for res in reservations %}
+      <div class="col-lg-6 col-xl-4">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <h5 class="fw-bold mb-0">Court {{ res.court.numero }}</h5>
+              <span class="badge bg-{{ res.court.surface.couleur_badge }}">
+                {{ res.court.surface.nom }}
+              </span>
+            </div>
+
+            <p class="mb-1"><strong>Date :</strong> {{ res.date|date:"d/m/Y" }}</p>
+            <p class="mb-1"><strong>Heure :</strong> {{ res.heure_debut|time:"H:i" }} ({{ res.duree }} min)</p>
+            <p class="mb-3">
+              <strong>Statut :</strong> 
+              <span class="badge {% if res.statut == 'confirmee' %}bg-success{% elif res.statut == 'en_attente' %}bg-warning{% else %}bg-secondary{% endif %}">
+                {{ res.get_statut_display }}
+              </span>
+            </p>
+            
+            <small class="text-muted">Réservé le : {{ res.cree_le|date:"d/m/Y à H:i" }}</small>
+          </div>
+          
+          <div class="card-footer bg-white border-0 text-end">
+            {% if res.statut == 'confirmee' %}
+              <form method="post" action="{% url 'cancel_reservation' res.id %}" style="display:inline;">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-danger btn-sm"
+                        onclick="return confirm('Voulez-vous vraiment annuler cette réservation ?')">
+                  Annuler
+                </button>
+              </form>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="text-center py-5">
+      <h4 class="text-muted">Aucune réservation trouvée.</h4>
+      <a href="/courts/" class="btn btn-success mt-3">Réserver un court maintenant</a>
+    </div>
+  {% endif %}
+</div>
+
+{% endblock %}

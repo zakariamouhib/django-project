@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+
+{% block title %}Accueil - Zaak Tennis Academy{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION (exactly bhal picture 1) -->
+<div class="position-relative text-center text-white py-5" style="background: linear-gradient(135deg, #0a3d2e 0%, #1a6350 45%, #26a17a 100%); padding-top: 160px; padding-bottom: 140px; overflow: hidden;">
+  <div class="container">
+    <h1 class="display-3 fw-bold mb-3" style="font-size: 3.4rem; letter-spacing: -2.5px;">
+      Bienvenue à Zaak Tennis Academy
+    </h1>
+    <p class="lead fs-4 mb-4" style="max-width: 720px; margin: 0 auto;">
+      Club de tennis moderne et académie de formation à Casablanca<br>
+      Formez-vous, jouez, progressez.
+    </p>
+  </div>
+
+  <!-- Elegant Wave -->
+  <svg class="position-absolute bottom-0 start-0 w-100" viewBox="0 0 1440 140" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: -3px;">
+    <path d="M0 120L48 100C96 80 192 40 288 40C384 40 480 80 576 90C672 100 768 80 864 70C960 60 1056 80 1152 90C1248 100 1344 80 1392 70L1440 60V140H0Z" fill="#f8f9fa"/>
+  </svg>
+</div>
+
+<!-- Pourquoi Zaak Tennis Academy ? (picture 1) -->
+<div class="container py-5 bg-light">
+  <h2 class="text-center fw-bold mb-5">Pourquoi Zaak Tennis Academy ?</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm text-center p-4">
+        <h5>6 Courts Haut de Gamme</h5>
+        <p class="text-muted">Terre battue, gazon et résine de compétition</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm text-center p-4">
+        <h5>Coaching Professionnel</h5>
+        <p class="text-muted">Entraîneurs certifiés et programmes personnalisés</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm text-center p-4">
+        <h5>Éclairage Nocturne</h5>
+        <p class="text-muted">Jouez à n'importe quelle heure</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Nos Programmes de Formation (picture 2) -->
+<div class="container py-5">
+  <h2 class="text-center fw-bold mb-5">Nos Programmes de Formation</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-4">
+        <h5 class="text-success fw-bold">Débutants</h5>
+        <p class="text-muted">Apprenez les bases du tennis en 8 semaines</p>
+        <ul class="list-unstyled">
+          <li>✓ Technique de base</li>
+          <li>✓ Règles du jeu</li>
+          <li>✓ 2 séances/semaine</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-4">
+        <h5 class="text-success fw-bold">Intensif</h5>
+        <p class="text-muted">Programme complet pour progresser rapidement</p>
+        <ul class="list-unstyled">
+          <li>✓ 4 séances/semaine</li>
+          <li>✓ Matchs réguliers</li>
+          <li>✓ Suivi vidéo</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-4">
+        <h5 class="text-success fw-bold">Compétition</h5>
+        <p class="text-muted">Préparation aux tournois officiels</p>
+        <ul class="list-unstyled">
+          <li>✓ Entraînement physique</li>
+          <li>✓ Stratégie de match</li>
+          <li>✓ Participation aux compétitions</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

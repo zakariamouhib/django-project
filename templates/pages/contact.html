@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact - Zaak Tennis Academy{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<div class="position-relative text-center text-white py-5" style="background: linear-gradient(135deg, #0a3d2e 0%, #1a6350 45%, #26a17a 100%); padding-top: 160px; padding-bottom: 140px;">
+  <div class="container">
+    <h1 class="display-4 fw-bold mb-3">Contactez-nous</h1>
+    <p class="lead fs-4">Nous sommes à votre écoute pour toutes vos demandes</p>
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row g-5">
+
+    <!-- Informations -->
+    <div class="col-lg-5">
+      <h2 class="fw-bold mb-4">Nos Coordonnées</h2>
+      <div class="mb-4">
+        <h5 class="text-success">Adresse</h5>
+        <p>EMSI Centre 2<br>Casablanca, Maroc</p>
+      </div>
+      <div class="mb-4">
+        <h5 class="text-success">Téléphone</h5>
+        <p><a href="tel:+212661234567" class="text-dark">+212 6 61 23 45 67</a></p>
+      </div>
+      <div class="mb-4">
+        <h5 class="text-success">Email</h5>
+        <p><a href="mailto:contact@zaaktennis.com" class="text-dark">contact@zaaktennis.com</a></p>
+      </div>
+      <div class="mb-4">
+        <h5 class="text-success">Horaires</h5>
+        <p>Lundi – Dimanche : 07h00 – 22h00</p>
+      </div>
+    </div>
+
+    <!-- Google Maps + Formulaire -->
+    <div class="col-lg-7">
+      <h2 class="fw-bold mb-4">Où nous trouver ?</h2>
+      
+      <!-- ← Hna l'map dyalk (EMSI Centre 2) -->
+      <div class="ratio ratio-16x9 rounded-4 shadow mb-4 overflow-hidden">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.5!2d-7.6123!3d33.5734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7cdec05e2fe93%3A0x4e9299482731e899!2sEMSI%20Centre%202!5e0!3m2!1sfr!2sma!4v1740000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+
+      <h2 class="fw-bold mb-4">Envoyez-nous un message</h2>
+      <form class="row g-3">
+        <div class="col-md-6"><input type="text" class="form-control form-control-lg" placeholder="Nom complet" required></div>
+        <div class="col-md-6"><input type="email" class="form-control form-control-lg" placeholder="Email" required></div>
+        <div class="col-12"><textarea class="form-control form-control-lg" rows="5" placeholder="Votre message..."></textarea></div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-success btn-lg px-5">Envoyer le message</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+{% endblock %}

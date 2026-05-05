@@ -1,0 +1,115 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Événements - Zaak Tennis Academy{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<div class="position-relative text-center text-white py-5" style="background: linear-gradient(135deg, #0a3d2e 0%, #1a6350 45%, #26a17a 100%); padding-top: 160px; padding-bottom: 140px;">
+  <div class="container">
+    <h1 class="display-4 fw-bold mb-3">Événements</h1>
+    <p class="lead fs-4">Découvrez tous les événements sportifs et tournois à Zaak Tennis Academy</p>
+  </div>
+</div>
+
+<div class="container py-5">
+
+  <h2 class="fw-bold mb-5 text-center">Événements à venir</h2>
+
+  <div class="row g-4">
+
+    <!-- 1 Tournoi International -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/evenements/tournoi-international.jpg' %}" class="card-img-top" style="height: 260px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold text-success">Tournoi International Zaak</h5>
+          <p class="text-muted">15 - 18 Juin 2026 • Casablanca</p>
+          <p class="small">Compétition internationale ouverte à tous les niveaux. Inscriptions ouvertes !</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">S'inscrire au tournoi</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 Journée des Enfants -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/evenements/journee-enfants.jpg' %}" class="card-img-top" style="height: 260px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold text-success">Journée des Enfants</h5>
+          <p class="text-muted">28 Juin 2026 • Zaak Academy</p>
+          <p class="small">Initiation gratuite + mini-tournoi pour les 6-14 ans. Avec cadeaux !</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Inscrire mon enfant</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Tournoi Nocturne -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/evenements/tournoi-nocturne.jpg' %}" class="card-img-top" style="height: 260px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold text-success">Tournoi Nocturne 2026</h5>
+          <p class="text-muted">10 Juillet 2026 • Courts éclairés</p>
+          <p class="small">Compétition sous les projecteurs. Ambiance unique !</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">S'inscrire</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 Coaching Clinic -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/evenements/coaching-clinic.jpg' %}" class="card-img-top" style="height: 260px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold text-success">Stage Pro Coaching Clinic</h5>
+          <p class="text-muted">5 - 10 Août 2026</p>
+          <p class="small">Avec coaches certifiés ITF. Places limitées.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Réserver ma place</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 Tennis Solidaire -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/evenements/tennis-solidaire.jpg' %}" class="card-img-top" style="height: 260px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold text-success">Tennis Solidaire - Au Nom de l'Enfance</h5>
+          <p class="text-muted">20 Septembre 2026</p>
+          <p class="small">Événement caritatif. Tous les bénéfices aux enfants.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Participer</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 Compétition Inter-Academies -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card h-100 shadow border-0 overflow-hidden">
+        <img src="{% static 'images/evenements/competition-inter.jpg' %}" class="card-img-top" style="height: 260px; object-fit: cover;" alt="">
+        <div class="card-body">
+          <h5 class="fw-bold text-success">Compétition Inter-Academies</h5>
+          <p class="text-muted">15 Octobre 2026</p>
+          <p class="small">Zaak vs les meilleures académies du Maroc.</p>
+        </div>
+        <div class="card-footer bg-white border-0">
+          <a href="/login" class="btn btn-success w-100">Suivre l'événement</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,46 @@
+{% extends "admin/index.html" %}
+{% load static %}
+
+{% block content %}
+<div class="row">
+    <!-- Stat Card 1 -->
+    <div class="col-md-3">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Total Réservations</h5>
+                <h2 class="card-text">{{ total_reservations }}</h2>
+            </div>
+        </div>
+    </div>
+    <!-- Stat Card 2 -->
+    <div class="col-md-3">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Ce mois</h5>
+                <h2 class="card-text">{{ reservations_this_month }}</h2>
+            </div>
+        </div>
+    </div>
+    <!-- Stat Card 3 -->
+    <div class="col-md-3">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Courts occupés</h5>
+                <h2 class="card-text">{{ occupied_courts }} / {{ total_courts }}</h2>
+            </div>
+        </div>
+    </div>
+    <!-- Stat Card 4 -->
+    <div class="col-md-3">
+        <div class="card text-white bg-danger mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Taux d'occupation</h5>
+                <h2 class="card-text">{{ occupation_rate }}%</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Le reste du dashboard par défaut (Recent actions + BACKEND) -->
+{{ block.super }}
+{% endblock %}
